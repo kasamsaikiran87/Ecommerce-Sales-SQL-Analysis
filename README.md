@@ -79,7 +79,7 @@ IGNORE 1 ROWS;
 ```
 
 4. **Run Analysis Queries**  
-Execute the SQL script `ecommerce_sales_analysis.sql` to generate insights.
+Execute the SQL script `ecommerce_analysis.sql` to generate insights.
 
 ---
 
@@ -107,9 +107,3 @@ WalmartSalesAnalysis/
 ├── ecommerce_sales_analysis.sql # SQL analysis script
 ├── README.md                    # Project documentation
 ```
-
----
-
-## Author
-**Saikiran Kasam**  
-Data Science Enthusiast | B.Tech Final Year | [GitHub](https://github.com/kasamsaikiran87)
